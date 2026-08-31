@@ -1,3 +1,5 @@
+
+
 # ReadMe
 
 >This repository has a structure of how a large flask application should look like. 
@@ -20,7 +22,7 @@ $ python manager.py test
 
 ## Run
 ``` sh
-$ python manager.py upgrade
+$ python manager.py db upgrade
 $ python manager.py seed
 $ python manager.py runserver
 ```
@@ -28,4 +30,3 @@ $ python manager.py runserver
 `localhost:5000/users`
 
 `localhost:5000/users/1`
-
